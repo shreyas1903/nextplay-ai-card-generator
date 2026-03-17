@@ -1,0 +1,68 @@
+import type { LiveGameState } from './types'
+
+export const MOCK_EVENTS: LiveGameState[] = [
+  {
+    minute: 5,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 0,
+    awayScore: 0,
+    event: 'foul',
+    detail: 'Late challenge in midfield — free kick to Arsenal.',
+  },
+  {
+    minute: 14,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 0,
+    awayScore: 0,
+    event: 'corner',
+    detail: 'Deflected shot behind — Arsenal corner on the right.',
+  },
+  {
+    minute: 27,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 1,
+    awayScore: 0,
+    event: 'goal',
+    detail: 'Arsenal score from a low cutback at the near post.',
+  },
+  {
+    minute: 41,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 1,
+    awayScore: 0,
+    event: 'var',
+    detail: 'VAR check for a possible handball in the box.',
+  },
+  {
+    minute: 52,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 1,
+    awayScore: 1,
+    event: 'goal',
+    detail: 'Chelsea equalize with a header from a wide cross.',
+  },
+  {
+    minute: 67,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 1,
+    awayScore: 1,
+    event: 'offside',
+    detail: "Offside trap — Chelsea's striker flagged as the pass was played.",
+  },
+  {
+    minute: 76,
+    homeTeam: 'Arsenal',
+    awayTeam: 'Chelsea',
+    homeScore: 1,
+    awayScore: 1,
+    event: 'corner',
+    detail: 'Chelsea win a corner after a blocked cross.',
+  },
+]
+
